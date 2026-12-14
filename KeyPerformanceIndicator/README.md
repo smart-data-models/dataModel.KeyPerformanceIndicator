@@ -1,10 +1,10 @@
 [![Smart Data Models](https://smartdatamodels.org/wp-content/uploads/2022/01/SmartDataModels_logo.png "Logo")](https://smartdatamodels.org)
-# KeyPerformanceIndicator
+# KeyPerformanceIndicator
 Version: 0.2.1
 
 ## Description 
 
-A Key Performance Indicator (KPI) is a type of performance measurement. KPIs evaluate the success of an organization or of a particular activity in which it engages.
+A Key Performance Indicator (KPI) is a type of performance measurement. KPIs evaluate the success of an organization or a particular activity in which it engages
 ### Specification
 
 Link to the [interactive specification](https://smart-data-models.github.io/data-models/swagger-viewer/?url=https://smart-data-models.github.io/dataModel.KeyPerformanceIndicator/KeyPerformanceIndicator/swagger.yaml)
@@ -58,3 +58,9 @@ Link to the [PostgreSQL schema](https://github.com/smart-data-models/dataModel.K
  If you wish to develop your own data model you can start from [contribution manual](https://bit.ly/contribution_manual). Several services have been developed to help with: 
  - [Test data model repository](https://smartdatamodels.org/index.php/data-models-contribution-api/) including the schema and example payloads, etc
  - [Generate PostgreSQL schema](https://smartdatamodels.org/index.php/sql-service/) to help create a table, create type, etc
+
+### Stay up to date
+
+Get the latest updates on the data models on [smartdatamodels.org](https://smartdatamodels.org).
+
+Subscribe to the [newsletter](https://smartdatamodels.org/index.php/subscriptions-page/) to receive the updates by email.
